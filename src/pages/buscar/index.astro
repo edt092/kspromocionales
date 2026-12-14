@@ -105,7 +105,7 @@ const waUrl = generalWhatsappUrl();
       <div class="p-4">
         ${p.category ? `<p class="text-xs uppercase tracking-wide text-label-light font-semibold mb-1">${esc(p.category.name)}</p>` : ''}
         <a href="/productos/${encodeURIComponent(p.slug)}/" class="font-heading font-bold text-[#0A0A23] leading-snug hover:text-ks-navy">${esc(p.name)}</a>
-        ${p.ref ? `<p class="text-xs text-gray-500 mt-1">Referencia ${esc(p.ref)}</p>` : ''}
+        ${p.providerRef || p.ref ? `<p class="text-xs text-gray-500 mt-1">Referencia ${esc(p.providerRef || p.ref)}</p>` : ''}
       </div>
     </article>`;
   }

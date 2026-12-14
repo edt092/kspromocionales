@@ -68,6 +68,9 @@ test('la búsqueda conserva TODOS los productos, con o sin foto (búsqueda exact
   const refs = new Set(idx.p.map((p) => p[3]));
   const missing = products.filter((p) => p.sourceProductId && !refs.has(p.sourceProductId)).map((p) => p.slug);
   assert.deepEqual(missing, []);
+  const providerRefs = new Set(idx.p.map((p) => p[6]).filter(Boolean));
+  const missingRef = products.filter((p) => p.referencia_proveedor && !providerRefs.has(p.referencia_proveedor)).map((p) => p.slug);
+  assert.deepEqual(missingRef.slice(0, 10), [], `${missingRef.length} REF de proveedor fuera del índice`);
 });
 
 // ----------------------------------------------------------------- home y categorías

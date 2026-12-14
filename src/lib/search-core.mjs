@@ -7,6 +7,7 @@
  *   palabra a su grupo, nunca mezclan categorías por coincidencias arbitrarias.
  * - Todas las palabras de la consulta deben coincidir (AND) con el inicio de alguna palabra del
  *   nombre, de la categoría o con la referencia numérica.
+ * - La REF del proveedor exacta (p. ej. «TE-647», «te647», «te 647») va primero (S1).
  */
 
 export const SYNONYM_GROUPS = [
@@ -50,13 +51,18 @@ for (const group of SYNONYM_GROUPS) {
   for (const w of norm) SYNONYMS.set(w, norm);
 }
 
-/** @param {{ c: [string,string,string][], p: [string,string,number,string,string,number[]][] }} data */
+/** Forma compacta de una REF: «TE-647» y «te 647» → «TE647». */
+export const compactRef = (s) => String(s ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+
+/** @param {{ c: [string,string,string][], p: [string,string,number,string,string,number[],string?][] }} data */
 export function buildIndex(data) {
   const categories = data.c.map(([id, slug, name]) => ({ id, slug, name, tokens: tokenize(name) }));
-  const products = data.p.map(([slug, name, cat, ref, image, extra]) => ({
+  const products = data.p.map(([slug, name, cat, ref, image, extra, providerRef]) => ({
     slug,
     name,
     ref,
+    providerRef: providerRef ?? '',
+    providerRefKey: compactRef(providerRef),
     image,
     category: categories[cat] ?? null,
     categoryIds: [categories[cat]?.id, ...(extra ?? []).map((i) => categories[i]?.id)].filter(Boolean),
@@ -79,8 +85,13 @@ export function search(index, query, opts = {}) {
   if (!terms.length) return opts.categoryId ? index.products.filter(inCategory) : [];
 
   const results = [];
+  const queryKey = compactRef(query);
   for (const p of index.products) {
     if (!inCategory(p)) continue;
+    if (queryKey.length >= 3 && p.providerRefKey === queryKey) {
+      results.push({ p, score: 1000 });
+      continue;
+    }
     let score = 0;
     let ok = true;
     for (const t of terms) {

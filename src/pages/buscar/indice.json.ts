@@ -8,7 +8,7 @@ import { getProductPhoto } from '@/lib/product-image';
  * ni descripciones largas (≈2.100 productos en unas decenas de KB comprimidas).
  *
  * Formato compacto: p = [slug, nombre, índice de categoría primaria, referencia, foto válida o '',
- * índices de categorías adicionales]. c = [id, slug, nombre] de cada categoría.
+ * índices de categorías adicionales, REF del proveedor]. c = [id, slug, nombre] de cada categoría.
  */
 export const GET: APIRoute = () => {
   const catIndex = new Map(allCategories.map((c, i) => [c.id, i]));
@@ -18,7 +18,7 @@ export const GET: APIRoute = () => {
       .slice(1)
       .map((id) => catIndex.get(id))
       .filter((i): i is number => i !== undefined);
-    return [prod.slug, prod.name, primary ? catIndex.get(primary.id) ?? -1 : -1, prod.sourceProductId ?? '', getProductPhoto(prod.images) ?? '', extra];
+    return [prod.slug, prod.name, primary ? catIndex.get(primary.id) ?? -1 : -1, prod.sourceProductId ?? '', getProductPhoto(prod.images) ?? '', extra, prod.referencia_proveedor ?? ''];
   });
   const c = allCategories.map((cat) => [cat.id, cat.slug, cat.name]);
   return new Response(JSON.stringify({ v: 1, c, p }), {
