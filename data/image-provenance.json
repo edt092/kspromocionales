@@ -1,0 +1,359 @@
+{
+ "note": "Procedencia de fotos recuperadas en la sesión 1 (S1D). scripts/catalog-integrity/image-health.mjs copia estos datos al manifiesto.",
+ "images": {
+  "/images/products/cp-ho-185.webp": {
+   "sha256": "e6bec5ba85e66a60dfd0ab6a0fdd28d3bf69d11a29fc423b837a38d9329a2fdb",
+   "ref": "HO-185",
+   "product": "jarra-plastica-ovalada-1000ml-produccion-nacional-5399",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/5399.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/HO-185/jarra-pl-stica-ovalada-1000ml---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 5399 = id que KronoSolo asocia a HO-185; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-of-122.webp": {
+   "sha256": "0c14c008d98bd26b33f77063190341e137ee0a854b454efad44605b6a09d5eb7",
+   "ref": "OF-122",
+   "product": "portatarjetas-arc-produccion-nacional-2385",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2385.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/OF-122/portatarjetas-arc---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2385 = id que KronoSolo asocia a OF-122; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-ju-35.webp": {
+   "sha256": "2871b2364e656900e58aaa75ec2733330b46fbecc61aa4bf48e415d14b7f3b30",
+   "ref": "JU-35",
+   "product": "frisbee-dinamo-produccion-nacional-2864",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2864.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/JU-35/frisbee-dinamo---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2864 = id que KronoSolo asocia a JU-35; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-11.webp": {
+   "sha256": "a32d7b0936ef4e3f8f9db9d07bf9e4ae156fadd633b9504a92e0226bf3dc6132",
+   "ref": "MU-11",
+   "product": "botilito-sport-laguna-800ml-4440",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/4440.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-11/botilito-sport-laguna---800ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 4440 = id que KronoSolo asocia a MU-11; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-125.webp": {
+   "sha256": "9c90f5a7c2fb4969c60a01badb76a2d5b4aa10481d4ece9a55dcb357744dbbca",
+   "ref": "VA-125",
+   "product": "alcancia-estrella-135cm-produccion-nacional-2390",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2390.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-125/alcanc-a-estrella-13-5cm--producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2390 = id que KronoSolo asocia a VA-125; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-161.webp": {
+   "sha256": "2c60459b334cb6bee50c8d790c56f8d2a3815938e99d56429305f46b5b4edb8b",
+   "ref": "MU-161",
+   "product": "mug-metalico-galileo-16oz-8060",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/8060.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-161/mug-met-lico-galileo-16oz), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 8060 = id que KronoSolo asocia a MU-161; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-225.webp": {
+   "sha256": "21998c0d89e2c00fb4e7ba386c66a8a4ddbc31c28ad67657e7383b92802fa987",
+   "ref": "VA-225",
+   "product": "estuche-multifuncion-produccion-nacional-2874",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2874.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-225/estuche-multifunci-n---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2874 = id que KronoSolo asocia a VA-225; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-178.webp": {
+   "sha256": "4914d9a9ee768b8de0e679a0881017891daa1e23ddd669bf87c9f361e152133a",
+   "ref": "MU-178",
+   "product": "botilito-murray-700ml-8665",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/8665.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-178/botilito-murray-700ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 8665 = id que KronoSolo asocia a MU-178; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-of-314.webp": {
+   "sha256": "0ee50918f579692ce5b87e24b8f0b13cd7879104b347cc07cf096aef0ac0bd21",
+   "ref": "OF-314",
+   "product": "portatarjetas-plastico-produccion-nacional-4462",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/4462.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/OF-314/portatarjetas-pl-stico---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 4462 = id que KronoSolo asocia a OF-314; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-307.webp": {
+   "sha256": "35630710fc93eab3d09e3b10930c6b69b8ef346025c0a666417750e970c710dc",
+   "ref": "MU-307",
+   "product": "botilito-en-aluminio-para-sublimacion-parsons-750ml-9968",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/9968.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-307/botilito-en-aluminio-para-sublimaci-n-parsons-750ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 9968 = id que KronoSolo asocia a MU-307; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-of-43.webp": {
+   "sha256": "5f04bc28826d89c54e69b4e808537c696a89a4203196fa01f5edd6012d4d4786",
+   "ref": "OF-43",
+   "product": "portaboligrafos-frost-produccion-nacional-2388",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2388.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/OF-43/portabol-grafos-frost---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2388 = id que KronoSolo asocia a OF-43; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-221.webp": {
+   "sha256": "c633a246adce4576791612b1fe904a7ae49af4a99cf69c6eed480b2892edea06",
+   "ref": "VA-221",
+   "product": "alcancia-piggy-produccion-nacional-2868",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2868.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-221/alcanc-a-piggy---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2868 = id que KronoSolo asocia a VA-221; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-259.webp": {
+   "sha256": "7b82e5ced8d0012aafd2e2e9cd532dd2c90e74e9bfb7f7e144614190dead724b",
+   "ref": "VA-259",
+   "product": "lonchera-multifuncion-produccion-nacional-3280",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/3280.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-259/lonchera-multifunci-n---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 3280 = id que KronoSolo asocia a VA-259; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-457.webp": {
+   "sha256": "7366c8eea0c98ed7a523c2544a056d2fef9cac3a23ffc2b1bb46eb314c114f3d",
+   "ref": "MU-457",
+   "product": "botilito-plastico-fruit-600ml-nuevo-13575",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/13575.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-457/botilito-pl-stico-fruit-rpet-600-ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 13575 = id que KronoSolo asocia a MU-457; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-401.webp": {
+   "sha256": "502809b28c4e2bd21fbb6bb9650256c4133fd7bb55c6ee7348ec450fca0b83be",
+   "ref": "MU-401",
+   "product": "vaso-yumbo-32oz-produccion-nacional-11149",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/11149.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-401/vaso-yumbo-32-oz---producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 11149 = id que KronoSolo asocia a MU-401; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-414.webp": {
+   "sha256": "9896281d93ea9582e81380aa3b84c1ee1c86cfc1bce6ab50c7ffb2145787ffec",
+   "ref": "MU-414",
+   "product": "mug-metalico-lumora-300ml-13524",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/13524.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-414/mug-met-lico-lumora-300-ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 13524 = id que KronoSolo asocia a MU-414; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-mu-455.webp": {
+   "sha256": "201b4cec802fde0fa96896782fc48e337dcde297d875e4cdfd2e527f38519c51",
+   "ref": "MU-455",
+   "product": "botilito-metalico-cuppa-600ml-nuevo-13571",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/13571.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/MU-455/botilito-met-lico-cuppa-600-ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 13571 = id que KronoSolo asocia a MU-455; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-157.webp": {
+   "sha256": "4e909f6a80e6919e8418dcb7781176ac5252c79ca6d3c75f9e81fed0e5e816e4",
+   "ref": "VA-157",
+   "product": "copa-para-vino-7oz-produccion-nacional-2007",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/2007.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-157/copa-para-vino-7oz--producci-n-nacional), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 2007 = id que KronoSolo asocia a VA-157; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/cp-va-570.webp": {
+   "sha256": "6fa997c4ad615905f4eca25530113fc3eb1a6406afaa791c0002b05bcf524a04",
+   "ref": "VA-570",
+   "product": "termo-bullet-350ml-912",
+   "replaces": [
+    "https://catalogospromocionales.com/images/productos/912.jpg"
+   ],
+   "source": "foto oficial del proveedor para la REF (https://catalogospromocionales.com/producto-cataprom/VA-570/termo-bullet-350ml), preparada en 9de9142 (feat/catalog-additions-2026-12-07)",
+   "identity": "id de proveedor 912 = id que KronoSolo asocia a VA-570; nombre y medidas compatibles; revisión visual",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/skil.jpg": {
+   "sha256": "5fae13123c5005cf56ffaa34f7fbea47cb9583d428d60cae54e15725633efee0",
+   "ref": "SKIL",
+   "product": "boligrafo-metalico-personalizado-articulos-promocionales",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/skil.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF SKIL y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/te-564.jpg": {
+   "sha256": "93e80a51bc317cf91d125a9f2501f9f5fd4d654d128ccf5648d2ff9db2be24ce",
+   "ref": "TE-564",
+   "product": "cargador-inalambrico-lampara-flex-personalizado",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/te-564.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF TE-564 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/lipsy.jpg": {
+   "sha256": "d82add85883bf839f26550b9a85d930ef7593299653f616569d3b6bd1d10d76d",
+   "ref": "LIPSY",
+   "product": "boligrafos-promocionales-lipsy-personalizado",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/lipsy.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF LIPSY y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/ven-spr-an.jpg": {
+   "sha256": "83a86a27ff372567d804b91156dd2e72c5fe54abc61fa8623286eb031d7a4465",
+   "ref": "VEN-SPR-AN",
+   "product": "boligrafo-ventura-spray-antibacteriano-oferta",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/ven-spr-an.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF VEN-SPR-AN y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/he-260.jpg": {
+   "sha256": "f728205ba620a6bccaa512f6b065836e7fb702a4fd00fb4e64d4de055bdbb19c",
+   "ref": "HE-260",
+   "product": "set-herramientas-personalizados-luz-car",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/he-260.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF HE-260 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/dickens.jpg": {
+   "sha256": "47c37d5b807513ca23f5d76ea2dba3d051e820f4ef162674e7491ab2b0e778fe",
+   "ref": "DICKENS",
+   "product": "boligrafos-metalicos-personalizados-articulos-promocionales",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/dickens.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF DICKENS y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/nu-09.jpg": {
+   "sha256": "b713f21f687995300fd38dbf1ff7df07b7803a72e8a84918a99360030c3f07e9",
+   "ref": "NU-09",
+   "product": "maletin-avenue-personalizado",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/nu-09.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF NU-09 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/te-648.jpg": {
+   "sha256": "3d7b9d70bf9d5c5a8b988fdb67ea6f057e1ae38b7f39f0267760d14f1d304ebb",
+   "ref": "TE-648",
+   "product": "cargador-inalambrico-heston-personalizado",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/te-648.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF TE-648 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/va-856.jpg": {
+   "sha256": "82f03b1f793b5fa9e67e3df03591dcdaf1b61297d654d215647dd09160a6348e",
+   "ref": "VA-856",
+   "product": "bolsa-metalizada-hologram-personalizada-colombia",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/va-856.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF VA-856 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/va-89.jpg": {
+   "sha256": "e9ffc78298d374db71a9e56887d6ef48949c3383c093a9549577f5071a747f30",
+   "ref": "VA-89",
+   "product": "pelota-antiestres-personalizada-6-3cm",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/va-89.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF VA-89 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/ll-101.jpg": {
+   "sha256": "56da4287c3d02a4a62a9d46757e3dad8871dca3a90d40e95c2ef137a5a503f3e",
+   "ref": "LL-101",
+   "product": "llavero-corcho-personalizado-colombia",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/ll-101.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF LL-101 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/us-61.jpg": {
+   "sha256": "de06ca7ddde2f4c48ad215c565a2712a97743e3d38f1736735871be31010d530",
+   "ref": "US-61",
+   "product": "usb-soccer-memoria-personalizado-colombia",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/us-61.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF US-61 y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/opera-roll.jpg": {
+   "sha256": "a1ff9daf781c71b8fcf06df1c88e97d88444834f2071748d7a023ca5755bf9d2",
+   "ref": "OPERA-ROLL",
+   "product": "opera-roller-personalizado-colombia",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/opera-roll.jpg, commit 92ebac0); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF OPERA-ROLL y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  },
+  "/images/products/pebble.jpg": {
+   "sha256": "b6547e7ca81dc74e82d1680278d3079eea688787393413d4d707b02a4aab5a3d",
+   "ref": "PEBBLE",
+   "product": "boligrafo-pebble-personalizado-colombia",
+   "source": "mismo archivo y misma REF en KronoSolo (ksp-ecommerce-engine public/images/products/pebble.jpg, commit 242e8a9); el catálogo CO se generó desde EC con estas rutas pero sin copiar los archivos",
+   "identity": "REF PEBBLE y nombre de archivo idénticos; revisión visual contra nombre y descripción",
+   "decidedAt": "2026-12-14",
+   "session": "S1D"
+  }
+ }
+}

@@ -8827,7 +8827,7 @@
       "Acero inoxidable"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/5399.jpg"
+      "/images/products/cp-ho-185.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Jarra Plastica Ovalada 1000ml - Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Jarra Plastica Ovalada 1000ml - Producción Naciona... | KS",
@@ -8843,7 +8843,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "supplier": "catalogospromocionales",
-    "sourceProductId": "5399"
+    "sourceProductId": "5399",
+    "referencia_proveedor": "HO-185"
   },
   {
     "id": "articulos-hogar-hielera-plastica-produccion-nacion",
@@ -10669,7 +10670,7 @@
       "Uso prolongado y duradero"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/2390.jpg"
+      "/images/products/cp-va-125.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Alcancía Estrella 13.5cm- Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Alcancía Estrella 13.5cm- Producción Nacional | KS Colombia",
@@ -10685,7 +10686,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2390"
+    "sourceProductId": "2390",
+    "referencia_proveedor": "VA-125"
   },
   {
     "id": "alcancia-balon-produccion-nacional-5687",
@@ -11646,7 +11648,7 @@
     "name": "Portabolígrafos Frost - Producción Nacional",
     "description": "Portabolígrafos Frost - Producción Nacional personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/2388.jpg"
+      "/images/products/cp-of-43.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/2388.jpg",
     "seoTitle": "Portabolígrafos Frost Personalizado | Colombia",
@@ -11672,7 +11674,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T09:52:02Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2388"
+    "sourceProductId": "2388",
+    "referencia_proveedor": "OF-43"
   },
   {
     "id": "portaboligrafos-3-en-1-produccion-nacional-2389",
@@ -11751,7 +11754,7 @@
     "name": "Portatarjetas Arc - Produccion Nacional",
     "description": "Portatarjetas Arc - Produccion Nacional personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/2385.jpg"
+      "/images/products/cp-of-122.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/2385.jpg",
     "seoTitle": "Portatarjetas Arc Personalizado | Colombia",
@@ -11777,7 +11780,8 @@
     "keywords": "Portatarjetas Arc, producción nacional, Bucaramanga, Bogotá, accesorios promocionales, personalización",
     "last_ai_update": "2026-04-22T00:45:20Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2385"
+    "sourceProductId": "2385",
+    "referencia_proveedor": "OF-122"
   },
   {
     "id": "portaidentificador-de-carnet-con-destapador-10378",
@@ -16230,7 +16234,7 @@
     "name": "Botilito Sport Laguna - 800ml",
     "description": "Botilito Sport Laguna - 800ml personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/4440.jpg"
+      "/images/products/cp-mu-11.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/4440.jpg",
     "seoTitle": "Botilito Sport Laguna 800ml Personalizado con Logo Colombia",
@@ -16257,7 +16261,8 @@
     "keywords": "botilito personalizado Colombia, botellas sport 800ml, articulos promocionales deportivos, tomatodos con logo, regalos corporativos Colombia",
     "last_ai_update": "2026-07-10T20:45:04.302Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "4440"
+    "sourceProductId": "4440",
+    "referencia_proveedor": "MU-11"
   },
   {
     "id": "botilitos-deportivos-botilito-en-pvc-curvy-525ml-p",
@@ -17767,7 +17772,7 @@
     "name": "Mug Metálico Galileo 16oz",
     "description": "Mug Metálico Galileo 16oz con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/8060.jpg"
+      "/images/products/cp-mu-161.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/8060.jpg",
     "seoTitle": "Mug Metálico Galileo 16oz Personalizado | Colombia",
@@ -17793,7 +17798,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T08:16:02Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "8060"
+    "sourceProductId": "8060",
+    "referencia_proveedor": "MU-161"
   },
   {
     "id": "mug-metalico-peyton-470-ml-8667",
@@ -18138,7 +18144,7 @@
       "Apto para lavavajillas y durable"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/11149.jpg"
+      "/images/products/cp-mu-401.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Vaso Yumbo 32oz Produccion Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Vaso Yumbo 32oz Personalizado Con Logo | Colombia",
@@ -18156,7 +18162,8 @@
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:47:49.592Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "11149"
+    "sourceProductId": "11149",
+    "referencia_proveedor": "MU-401"
   },
   {
     "id": "mug-plasticos-mug-plastico-morning-320ml-produccio",
@@ -18421,7 +18428,7 @@
       "Compatible con bebidas frias y calientes hasta 80 grados"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/9968.jpg"
+      "/images/products/cp-mu-307.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Botilito en Aluminio Para Sublimación Parsons 750ml. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Botilito Aluminio Personalizado 750ml Sublimacion Colombia",
@@ -18439,7 +18446,8 @@
     "last_ai_update": "2026-07-10T20:48:09.260Z",
     "categoria": "Tomatodos y Botilitos Personalizados",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "9968"
+    "sourceProductId": "9968",
+    "referencia_proveedor": "MU-307"
   },
   {
     "id": "mug-metalico-para-sublimacion-galileo-450ml-9969",
@@ -18603,7 +18611,7 @@
       "Diseño moderno que refleja profesionalismo empresarial"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/912.jpg"
+      "/images/products/cp-va-570.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Termo Bullet 350ml. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Termo Bullet 350ml Personalizado - Obsequios Corporativos Colombia",
@@ -18621,7 +18629,8 @@
     "last_ai_update": "2026-07-10T20:48:23.945Z",
     "categoria": "Termos Personalizados",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "912"
+    "sourceProductId": "912",
+    "referencia_proveedor": "VA-570"
   },
   {
     "id": "termo-zeus-500-ml-4432",
@@ -19031,7 +19040,7 @@
     "name": "Copa Para Vino 7oz- Producción Nacional",
     "description": "Copa Para Vino 7oz- Producción Nacional personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/2007.jpg"
+      "/images/products/cp-va-157.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/2007.jpg",
     "seoTitle": "Copa Para Vino 7oz Personalizada | Colombia",
@@ -19057,7 +19066,8 @@
     "keywords": "copa para vino 7oz, copas personalizadas, bar y vino, Bucaramanga, Bogotá, promocionales Colombia",
     "last_ai_update": "2026-04-21T23:56:22Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2007"
+    "sourceProductId": "2007",
+    "referencia_proveedor": "VA-157"
   },
   {
     "id": "copa-cilindrica-2oz-cristal-produccion-nacional-5480",
@@ -21188,7 +21198,7 @@
     "name": "Portatarjetas Plástico - Produccion Nacional",
     "description": "Cotiza Portatarjetas Plástico - Produccion Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/4462.jpg"
+      "/images/products/cp-of-314.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/4462.jpg",
     "seoTitle": "Portatarjetas Plástico - Producción Nacional | Colombia",
@@ -21214,7 +21224,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T09:53:46Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "4462"
+    "sourceProductId": "4462",
+    "referencia_proveedor": "OF-314"
   },
   {
     "id": "mobile-holder-3-1-produccion-nacional-3471",
@@ -26000,7 +26011,7 @@
     "name": "Alcancia Piggy - Producción Nacional",
     "description": "Alcancia Piggy - Producción Nacional personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/2868.jpg"
+      "/images/products/cp-va-221.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/2868.jpg",
     "seoTitle": "Alcancía Piggy Promocional Personalizada | Colombia",
@@ -26026,7 +26037,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T06:51:12Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2868"
+    "sourceProductId": "2868",
+    "referencia_proveedor": "VA-221"
   },
   {
     "id": "alcancia-flex-produccion-nacional-7578",
@@ -26741,7 +26753,7 @@
     "name": "Estuche Multifunción - Producción Nacional",
     "description": "Estuche Multifunción - Producción Nacional personalizado con logo. Producto promocional para empresas en Colombia.",
     "images": [
-      "https://catalogospromocionales.com/images/productos/2874.jpg"
+      "/images/products/cp-va-225.webp"
     ],
     "imagen_original_url": "https://catalogospromocionales.com/images/productos/2874.jpg",
     "seoTitle": "Estuche Multifunción Personalizado - Producción Nacional Colombia",
@@ -26767,7 +26779,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T06:58:54Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2874"
+    "sourceProductId": "2874",
+    "referencia_proveedor": "VA-225"
   },
   {
     "id": "cosmetiquera-monroe-8233",
@@ -28177,7 +28190,7 @@
       "Material resistente, ideal para uso repetitivo en exteriores."
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/2864.jpg"
+      "/images/products/cp-ju-35.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Frisbee Dínamo - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Frisbee Dínamo Personalizado | Marketing en Colombia",
@@ -28194,7 +28207,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T03:32:20Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "2864"
+    "sourceProductId": "2864",
+    "referencia_proveedor": "JU-35"
   },
   {
     "id": "juegos-7685",
@@ -35952,7 +35966,7 @@
       "Opciones de colores variados para alinear con identidad visual de marca"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/8665.jpg"
+      "/images/products/cp-mu-178.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Murray 700ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Murray 700ml Personalizado para Empresas en Colombia",
@@ -35970,7 +35984,8 @@
     "last_ai_update": "2026-07-10T20:51:33.897Z",
     "categoria": "Tomatodos y Botilitos Personalizados",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "8665"
+    "sourceProductId": "8665",
+    "referencia_proveedor": "MU-178"
   },
   {
     "id": "infantil-7243",
@@ -36156,7 +36171,7 @@
       "Producción local en Colombia, asegurando agilidad en entrega y customización."
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/3280.jpg"
+      "/images/products/cp-va-259.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Lonchera Multifunción - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Lonchera Multifunción Personalizada | Colombia",
@@ -36174,7 +36189,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T04:04:54Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "3280"
+    "sourceProductId": "3280",
+    "referencia_proveedor": "VA-259"
   },
   {
     "id": "juegos-10651",
@@ -38733,7 +38749,7 @@
       "Colores vibrantes que destacan tu marca corporativa"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/13575.jpg"
+      "/images/products/cp-mu-457.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Plástico, Fruit 600ml Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Fruit 600ml Personalizado para Empresas Colombia",
@@ -38751,7 +38767,8 @@
     "last_ai_update": "2026-07-10T20:51:43.148Z",
     "categoria": "Tomatodos y Botilitos Personalizados",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "13575"
+    "sourceProductId": "13575",
+    "referencia_proveedor": "MU-457"
   },
   {
     "id": "novedades-13578",
@@ -38840,7 +38857,7 @@
       "Contribuye a politicas de sostenibilidad corporativa"
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/13571.jpg"
+      "/images/products/cp-mu-455.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Metálico Cuppa 600ml Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Metalico Cuppa 600ml Personalizado para Empresas Colombia",
@@ -38858,7 +38875,8 @@
     "last_ai_update": "2026-07-10T20:51:58.048Z",
     "categoria": "Tomatodos y Botilitos Personalizados",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "13571"
+    "sourceProductId": "13571",
+    "referencia_proveedor": "MU-455"
   },
   {
     "id": "novedades-13572",
@@ -40935,7 +40953,7 @@
       "Diseño ergonómico y ligero para fácil transporte y agarre cómodo."
     ],
     "images": [
-      "https://catalogospromocionales.com/images/productos/13524.jpg"
+      "/images/products/cp-mu-414.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mug Metálico Lumora 300ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mug Metálico Lumora 300ml Personalizado | Colombia",
@@ -40952,7 +40970,8 @@
     "quality_score": 100,
     "last_ai_update": "2026-04-20T04:25:18Z",
     "supplier": "catalogospromocionales",
-    "sourceProductId": "13524"
+    "sourceProductId": "13524",
+    "referencia_proveedor": "MU-414"
   },
   {
     "id": "novedades-13525",
