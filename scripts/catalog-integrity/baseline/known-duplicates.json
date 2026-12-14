@@ -1,0 +1,344 @@
+{
+  "note": "Duplicados conocidos en origin/main f497403 (2026-12-14). Se resuelven en la sesión 3 (duplicados/301/410); las pruebas fallan si aparece uno NUEVO.",
+  "referencia_proveedor": {
+    "ASTON-STY": [
+      "aston-stylus-metalico-7852",
+      "aston-stylus-metalico-articulos-promocionales"
+    ],
+    "BOL-AVERT": [
+      "boligrafo-antiestres-personalizado",
+      "boligrafo-avert-13418"
+    ],
+    "BOL-BIGBAN": [
+      "boligrafo-big-bang-13175",
+      "boligrafo-big-bang-personalizado-colombia"
+    ],
+    "BOL-BLINK": [
+      "boligrafo-blink-13438",
+      "boligrafo-blink-personalizado-articulos-promocionales"
+    ],
+    "BRINK-STY": [
+      "boligrafo-brink-stylus-9835",
+      "boligrafo-stylus-personalizado-articulos-promocionales-colombia"
+    ],
+    "CLAS": [
+      "boligrafo-metalico-personalizado-clas-oferta",
+      "clas-oferta-8593"
+    ],
+    "CP-286": [
+      "bola-antiestres-rubber-9738",
+      "pelota-antiestres-personalizada-rubber"
+    ],
+    "DWELL": [
+      "boligrafo-mini-dwell-13512",
+      "relojes-boligrafo-mini-dwell"
+    ],
+    "ECO-PET": [
+      "boligrafos-eco-pet-personalizados-articulos-promocionales",
+      "eco-pet-9391"
+    ],
+    "GEMINI-INF": [
+      "lapiz-infinito-gemini-nuevo-13540",
+      "lapiz-infinito-gemini-personalizado"
+    ],
+    "HO-403": [
+      "cobija-pillow-13501",
+      "relojes-cobija-pillow"
+    ],
+    "INFINI-2-1": [
+      "boligrafo-infinity-2-1-oferta-9962",
+      "boligrafo-infinity-2-1-promocional"
+    ],
+    "JOVI-ECO": [
+      "boligrafo-jovi-eco-9844",
+      "boligrafo-jovi-eco-personalizado"
+    ],
+    "JOVI-MET": [
+      "boligrafo-jovi-metalizado-10022",
+      "boligrafo-jovi-metalizado-personalizado-articulos-promocionales"
+    ],
+    "JU-26": [
+      "juego-desestresante-con-clips-2198",
+      "muneco-antiestres-personalizado-clips"
+    ],
+    "JU-90": [
+      "frisbee-pop-10484",
+      "pelota-antiestres-personalizada"
+    ],
+    "KAISER-BAM": [
+      "kaiser-stylus-bamboo-10315",
+      "kaiser-stylus-bamboo-articulos-promocionales"
+    ],
+    "LEPPER": [
+      "boligrafo-lepper-10024",
+      "boligrafo-lepper-personalizado"
+    ],
+    "LL-111": [
+      "llavero-pop-10076",
+      "llavero-pop-personalizado-silicona"
+    ],
+    "MARCADOR": [
+      "marcador-borrable-3999",
+      "marcador-borrable-personalizado-colombia"
+    ],
+    "MB01": [
+      "estuche-aluminio-1061",
+      "estuche-aluminio-personalizado-colombia"
+    ],
+    "MILLA-ROL": [
+      "milla-roller-stylus-5848",
+      "milla-roller-stylus-articulos-promocionales"
+    ],
+    "ML-275": [
+      "portatarjetas-ml-275-oferta-4816",
+      "portatarjetas-personalizado-ml-275"
+    ],
+    "ML-334": [
+      "portapapel-car-oferta-7440",
+      "portapapel-personalizado-master-line"
+    ],
+    "ML-382": [
+      "soporte-moviles-ml-382-personalizado",
+      "soporte-para-moviles-ml-382-oferta-9177"
+    ],
+    "ML-383-1": [
+      "set-ml-383-ii-13606",
+      "set-ml-383-ii-personalizado-articulos-promocionales"
+    ],
+    "MOP-TWO-C": [
+      "mop-bicolor-8947",
+      "mop-bicolor-personalizado-articulos-promocionales"
+    ],
+    "MU-265": [
+      "botilito-plastico-alepy-petg-750ml-oferta-9557",
+      "vaso-personalizado-petg-750ml-colombia"
+    ],
+    "MU-266": [
+      "botilito-plastico-nomix-petg-750ml-oferta-9558",
+      "botilito-plastico-nomix-petg-750ml-personalizado"
+    ],
+    "MU-267": [
+      "botilito-en-tritan-swat-600ml-oferta-9559",
+      "botilito-tritan-600ml-personalizado-oferta"
+    ],
+    "MU-292": [
+      "botilito-plastico-personalizado-650ml",
+      "botilito-plastico-santino-650ml-oferta-9774"
+    ],
+    "MU-324": [
+      "botilito-plastico-mack-petg-700ml-oferta-10091",
+      "botilito-plastico-petg-700ml-personalizado"
+    ],
+    "MU-364": [
+      "mug-plastico-pacific-450ml-oferta-10581",
+      "vaso-personalizado-450ml-plastico-doble-pared"
+    ],
+    "OF-360-1": [
+      "resaltador-triangulo-eco-13187",
+      "resaltador-triangulo-eco-articulos-promocionales"
+    ],
+    "OF-374": [
+      "resaltador-de-cera-fiona-5749",
+      "resaltador-fiona-articulos-promocionales-colombia"
+    ],
+    "OF-376-1": [
+      "set-mini-resaltador-de-tinta-6594",
+      "set-mini-resaltador-tinta-personalizado-colombia"
+    ],
+    "OF-415": [
+      "set-de-resaltadores-de-cera-trio-6524",
+      "set-resaltadores-cera-articulos-promocionales-colombia"
+    ],
+    "OF-419-1": [
+      "set-resaltador-fingers-ii-eco-10720",
+      "set-resaltador-fingers-ii-eco-personalizado"
+    ],
+    "OF-647": [
+      "resaltador-relaxy-10838",
+      "resaltador-relaxy-personalizado-colombia"
+    ],
+    "RE-200": [
+      "reloj-wall-bamboo-10578",
+      "reloj-wall-bamboo-personalizado"
+    ],
+    "SET-BAMBOO": [
+      "set-boligrafo-portaminas-bamboo-personalizado",
+      "set-boligrafo-y-portaminas-bamboo-9682"
+    ],
+    "SET-VECTOR": [
+      "set-boligrafos-vector-promocionales-colombia",
+      "set-de-boligrafos-vector-13465"
+    ],
+    "SO-15": [
+      "paraguas-profesional-en-fibra-de-vidrio-30-2145",
+      "paraguas-profesional-en-fibra-de-vidrio-30-2145-3863"
+    ],
+    "SO-41": [
+      "paraguas-colombia-27-5913",
+      "paraguas-colombia-27-5913-3858"
+    ],
+    "SO-43": [
+      "mini-paraguas-strap-21-6201",
+      "mini-paraguas-strap-21-6201-3856"
+    ],
+    "SO-44": [
+      "paraguas-brook-27-6369",
+      "paraguas-brook-27-6369-3857"
+    ],
+    "SO-44-1": [
+      "paraguas-brook-ergo-27-7512",
+      "paraguas-brook-ergo-27-7512-3865",
+      "paraguas-brook-ergo-27-9187"
+    ],
+    "SO-47": [
+      "mini-paraguas-hansel-21-6868",
+      "mini-paraguas-hansel-21-6868-3854"
+    ],
+    "SO-47-2": [
+      "bolsa-plegable-para-paraguas-hansel-oferta-8657",
+      "bolsa-plegable-paraguas-hansel-colombia"
+    ],
+    "SO-49": [
+      "paraguas-fiori-23-7515",
+      "paraguas-fiori-23-7515-3864"
+    ],
+    "SO-50": [
+      "paraguas-freerain-23-7627",
+      "paraguas-freerain-23-7627-3866"
+    ],
+    "SO-58": [
+      "mini-paraguas-lloyd-21-8658",
+      "mini-paraguas-lloyd-21-8658-3868"
+    ],
+    "SO-65": [
+      "paraguas-kenny-215-8909",
+      "paraguas-kenny-215-8909-3874"
+    ],
+    "SO-66": [
+      "mini-paraguas-biondi-21-8911",
+      "mini-paraguas-biondi-21-8911-3873"
+    ],
+    "SO-72": [
+      "mini-paraguas-maverick-21-9426",
+      "mini-paraguas-maverick-21-9426-3878"
+    ],
+    "SO-73": [
+      "paraguas-dayton-23-9790",
+      "paraguas-dayton-23-9790-3846"
+    ],
+    "TE-506": [
+      "portatarjetas-antiestres-personalizado",
+      "portatarjetas-pop-10149"
+    ],
+    "TE-644": [
+      "pelota-antiestres-personalizada-soporte-celular",
+      "soporte-para-celular-pop-it-13320"
+    ],
+    "TEMPO": [
+      "boligrafo-tempo-personalizado",
+      "tempo-7855"
+    ],
+    "US-30": [
+      "memoria-usb-boligrafo-king-personalizado",
+      "memoria-usb-boligrafo-king-precio-neto-5723"
+    ],
+    "VA-1202": [
+      "camion-antiestres-13492",
+      "camion-antiestres-personalizado"
+    ],
+    "VA-1203": [
+      "alcancia-piggy-max-13495",
+      "relojes-alcancia-piggy-max"
+    ],
+    "VA-305": [
+      "corazon-antiestres-3650",
+      "pelota-antiestres-personalizada-va-305"
+    ],
+    "VA-459": [
+      "bola-antiestres-tricolor-5877",
+      "pelota-antiestres-personalizada-colombia"
+    ],
+    "VA-571": [
+      "maletin-trolley-bag-norris-oferta-6925",
+      "maletin-trolley-bag-norris-personalizado"
+    ],
+    "VA-631": [
+      "gota-antiestres-7597",
+      "pelota-antiestres-personalizada-colombia-va-631"
+    ],
+    "VA-810-1": [
+      "dispensador-bolsas-antibacteriano-personalizado",
+      "dispensador-de-bolsas-bone-material-antibacteriano-9695"
+    ],
+    "VA-846": [
+      "colgador-botellas-carabinero-personalizado-colombia",
+      "colgador-de-botellas-con-carabinero-oferta-9116"
+    ],
+    "VA-87": [
+      "llavero-antiestres-ball-1216",
+      "llaveros-personalizados-antiestres-ball"
+    ],
+    "VA-89": [
+      "bola-antiestres-neon-63cm-1213",
+      "pelota-antiestres-personalizada-6-3cm"
+    ],
+    "VA-89-2": [
+      "bola-antiestres-neon-67cm-10947",
+      "pelota-antiestres-personalizada-67cm"
+    ],
+    "VA-977": [
+      "dispensador-bolsas-linterna-led-personalizado-colombia",
+      "dispensador-de-bolsas-muller-oferta-9934"
+    ],
+    "VA-982": [
+      "soporte-moviles-antistres-personalizado",
+      "soporte-para-moviles-antiestres-10158"
+    ],
+    "VA-984": [
+      "bola-pop-it-10160",
+      "pelota-antiestres-personalizada-silicona"
+    ],
+    "VA-993": [
+      "morral-backpack-padrax-oferta-10170",
+      "morral-backpack-personalizado-colombia"
+    ],
+    "VECTOR-ROL": [
+      "boligrafo-vector-roller-personalizado",
+      "vector-roller-13461"
+    ],
+    "VENT-ECO-S": [
+      "ventura-eco-stylus-9250",
+      "ventura-eco-stylus-articulos-promocionales-colombia"
+    ],
+    "VINNIE-AN": [
+      "boligrafo-antibacteriano-personalizado-colombia",
+      "boligrafo-vinnie-antibacteriano-9611"
+    ]
+  },
+  "sourceProductId": {
+    "4439": [
+      "botilito-sport-titan-650-ml-produccion-nacional-4439",
+      "botilito-sport-titan-690-ml-produccion-nacional-4439"
+    ],
+    "5159": [
+      "botilito-mini-spring-550ml-5159",
+      "botilito-mini-spring-590ml-tapa-importada-o-nacional-5159"
+    ],
+    "5741": [
+      "botilito-en-pvc-helice-650ml-produccion-nacional-5741",
+      "botilito-en-pvc-helice-760ml-produccion-nacional-5741"
+    ],
+    "6322": [
+      "botilito-en-pvc-curvy-500ml-produccion-nacional-6322",
+      "botilito-en-pvc-curvy-525ml-produccion-nacional-6322"
+    ],
+    "6706": [
+      "botilito-supra-en-pet-600ml-produccion-nacional-6706",
+      "botilito-supra-en-pet-610ml-produccion-nacional-6706"
+    ],
+    "10688": [
+      "botilito-plastico-wonder-650ml-produccion-nacional-10688",
+      "botilito-plastico-wonder-700ml-produccion-nacional-10688"
+    ]
+  }
+}
