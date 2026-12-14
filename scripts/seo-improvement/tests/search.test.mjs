@@ -9,7 +9,7 @@ const categories = JSON.parse(readFileSync(new URL('../../../data/categories.jso
 const catIdx = new Map(categories.map((c, i) => [c.id, i]));
 const index = buildIndex({
   c: categories.map((c) => [c.id, c.slug, c.name]),
-  p: products.map((p) => [p.slug, p.name, catIdx.get(p.categoryId) ?? -1, p.sourceProductId ?? '', '', (p.secondaryCategoryIds ?? []).map((id) => catIdx.get(id))]),
+  p: products.map((p) => [p.slug, p.name, catIdx.get(p.categoryId) ?? -1, p.sourceProductId ?? '', '', (p.secondaryCategoryIds ?? []).map((id) => catIdx.get(id)), p.referencia_proveedor ?? '']),
 });
 const names = (rs) => rs.map((r) => r.name);
 
@@ -23,6 +23,11 @@ test('normaliza tildes, mayúsculas y plurales simples', () => {
 test('referencia exacta encuentra el producto', () => {
   const r = search(index, '10663');
   assert.equal(r[0].slug, 'boligrafo-aldrich-solido-10663');
+});
+
+test('REF de proveedor exacta encuentra el producto (con guion, sin guion o en minúsculas)', () => {
+  const target = products.find((p) => p.referencia_proveedor === 'TE-647');
+  for (const q of ['TE-647', 'te647', 'te 647']) assert.equal(search(index, q)[0]?.slug, target.slug, q);
 });
 
 test('sinónimos locales: lapicero y esfero encuentran bolígrafos', () => {
