@@ -1,53 +1,43 @@
-import { existsSync } from 'node:fs';
 import path from 'node:path';
+import manifest from '@data/image-health.json';
+import { createImageHealth, PLACEHOLDER_PRODUCT_IMAGE, IMAGE_STATUS } from '@/lib/image-health.mjs';
 
-export const PLACEHOLDER_PRODUCT_IMAGE = '/images/products/_placeholder-ksp-co.jpg';
-
-/**
- * Resuelve la imagen servible de un producto (T07, migración de imágenes).
- *
- * Acepta:
- *  - URLs https:// (o http://) del proveedor, mientras no exista un asset propio;
- *  - rutas locales absolutas bajo /images/ que EXISTAN en public/ (assets propios migrados).
- * Rechaza rutas relativas, `..`, esquemas como `data:`/`javascript:` y archivos inexistentes:
- * esos casos caen al placeholder. Antes solo se aceptaba `http`, de modo que cualquier imagen
- * migrada a /images/products/… habría terminado en el placeholder.
- *
- * Se ejecuta en build (sitio estático), por eso puede comprobar el disco. Se usa cwd (raíz del
- * proyecto al correr `astro build`) y no import.meta.url, que apunta al chunk empaquetado.
- */
-const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
-const existsCache = new Map<string, boolean>();
-
-function isServableLocal(src: string): boolean {
-  if (!src.startsWith('/images/') || src.includes('..') || src.includes('\\') || src.includes('\0')) return false;
-  if (!existsCache.has(src)) {
-    const full = path.resolve(PUBLIC_DIR, `.${decodeURIComponent(src)}`);
-    existsCache.set(src, full.startsWith(path.resolve(PUBLIC_DIR)) && existsSync(full));
-  }
-  return existsCache.get(src)!;
-}
+export { PLACEHOLDER_PRODUCT_IMAGE, IMAGE_STATUS };
 
 /**
- * El proveedor redirige permanentemente (301/308) catalogospromocionales.com → cataprom.com
- * (verificado el 2026-10-09). Servir la URL final ahorra un salto de red por imagen sin tocar
- * los datos de origen. Reversible: basta con devolver la URL sin cambios.
+ * Imágenes de producto (S1B). Toda la lógica de estado vive en src/lib/image-health.mjs:
+ *  - las fotos locales se validan en cada build leyendo public/ (recuperación automática);
+ *  - las externas usan el historial de sondas de data/image-health.json (el build no usa red);
+ *  - solo LOCAL_VALID y EXTERNAL_VALID se pintan como foto; el placeholder nunca se usa como
+ *    foto comercial.
+ * Se usa cwd (raíz del proyecto al correr `astro build`) y no import.meta.url, que apunta al
+ * chunk empaquetado.
  */
-const SUPPLIER_REDIRECT = /^https?:\/\/(?:www\.)?catalogospromocionales\.com\/images\//i;
-export function resolveSupplierImageUrl(src: string): string {
-  return SUPPLIER_REDIRECT.test(src) ? src.replace(SUPPLIER_REDIRECT, 'https://cataprom.com/images/') : src;
-}
+const health = createImageHealth({ publicDir: path.resolve(process.cwd(), 'public'), manifest: manifest as any });
 
-export function isServableProductImage(src: unknown): src is string {
-  if (typeof src !== 'string' || !src.trim()) return false;
-  if (/^https?:\/\//i.test(src)) return true;
-  return isServableLocal(src);
-}
+export const imageStatus = (src: string | undefined | null): string => health.statusOf(src);
 
+/** Fotos exhibibles del producto, en su orden original. */
 export function getValidProductImages(images?: string[]): string[] {
-  return (images ?? []).filter(isServableProductImage).map(resolveSupplierImageUrl);
+  return health.showcaseImages(images);
 }
 
-export function getProductImage(images?: string[]): string {
-  return getValidProductImages(images)[0] ?? PLACEHOLDER_PRODUCT_IMAGE;
+/** Primera foto exhibible o null (sin placeholder). */
+export function getProductPhoto(images?: string[]): string | null {
+  return health.photoOf(images);
+}
+
+export function hasProductPhoto(p: { images?: string[] }): boolean {
+  return getProductPhoto(p.images) !== null;
+}
+
+/** Estado resumido de las imágenes de un producto (para auditoría y depuración). */
+export function productImageStatus(images?: string[]): string {
+  return health.productStatus(images);
+}
+
+/** Foto de categoría (S1C): solo si es una foto válida; el dato apunta a una foto local de un
+ *  producto real de la categoría (`imageSourceProduct`). */
+export function getCategoryPhoto(cat: { image?: string | null }): string | null {
+  return cat.image ? health.photoOf([cat.image]) : null;
 }

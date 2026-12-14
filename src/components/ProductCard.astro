@@ -1,7 +1,8 @@
 ---
 import Icon from '@/components/Icon.astro';
 import { productWhatsappUrl } from '@/lib/whatsapp';
-import { getProductImage } from '@/lib/product-image';
+import { getProductPhoto } from '@/lib/product-image';
+import PhotoPending from '@/components/PhotoPending.astro';
 
 interface Props {
   product: {
@@ -19,19 +20,25 @@ interface Props {
 }
 
 const { product, eager = false } = Astro.props;
-const image = getProductImage(product.images);
+// Solo fotos válidas (S1B); sin foto se muestra un panel neutro, nunca un icono roto ni una
+// foto genérica que el cliente pueda confundir con el producto.
+const image = getProductPhoto(product.images);
 ---
 
 <article class="card-product group" data-tilt data-tilt-max="4">
   <a href={`/productos/${product.slug}/`} class="block relative aspect-product overflow-hidden bg-ks-navy-wash">
-    <img
-      src={image}
-      alt={product.name}
-      loading={eager ? 'eager' : 'lazy'}
-      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-      width="400"
-      height="400"
-    />
+    {image ? (
+      <img
+        src={image}
+        alt={product.name}
+        loading={eager ? 'eager' : 'lazy'}
+        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+        width="400"
+        height="400"
+      />
+    ) : (
+      <PhotoPending reference={product.sourceProductId} />
+    )}
     {product.bestseller && <span class="badge-popular absolute top-3 left-3">Bestseller</span>}
   </a>
   <div class="p-4 flex flex-col flex-1">
