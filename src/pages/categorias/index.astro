@@ -1,5 +1,6 @@
 ---
-import { resolveSupplierImageUrl } from '@/lib/product-image';
+import { getCategoryPhoto } from '@/lib/product-image';
+import PhotoPending from '@/components/PhotoPending.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
 import { SITE } from '@/lib/site';
@@ -7,7 +8,6 @@ import { collectionPageSchema, breadcrumbListSchema } from '@/lib/schema';
 import categories from '@data/categories.json';
 import { categoryProductCount } from '@/lib/catalog';
 
-const fallbackImage = '/images/products/_placeholder-ksp-co.jpg';
 function countFor(catId: string) {
   return categoryProductCount(catId);
 }
@@ -56,15 +56,18 @@ const jsonLd = [
           style={`--stagger: ${(i % 6) * 50}ms`}
         >
           <div class="aspect-[4/3] w-full overflow-hidden bg-ks-navy-wash">
+            {getCategoryPhoto(cat) ? (
             <img
-              src={cat.image ? resolveSupplierImageUrl(cat.image) : fallbackImage}
+              src={getCategoryPhoto(cat)!}
               alt={cat.name}
               loading={i < 4 ? 'eager' : 'lazy'}
               width="400"
               height="300"
-              onerror={`this.onerror=null;this.src='${fallbackImage}'`}
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
+            ) : (
+              <PhotoPending />
+            )}
           </div>
           <div class="p-6">
             <h2 class="font-heading font-bold text-[#0A0A23] mb-1 leading-snug">{cat.name}</h2>
