@@ -102,7 +102,7 @@ import Icon from '@/components/Icon.astro';
     list.innerHTML = q.items
       .map(
         (i, idx) => `<li class="flex items-center gap-4 p-4" data-slug="${esc(i.slug)}">
-          ${i.image ? `<img src="${esc(i.image)}" alt="" width="64" height="64" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" />` : ''}
+          ${i.image ? `<img src="${esc(i.image)}" alt="" width="64" height="64" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" onerror="this.remove()" />` : ''}
           <div class="flex-1 min-w-0">
             <a href="/productos/${encodeURIComponent(i.slug)}/" class="font-semibold text-[#0A0A23] hover:text-ks-navy">${esc(i.name)}</a>
             ${i.ref ? `<p class="text-xs text-gray-500">Referencia ${esc(i.ref)}</p>` : ''}

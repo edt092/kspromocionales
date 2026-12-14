@@ -1,0 +1,24 @@
+---
+import Icon from '@/components/Icon.astro';
+/**
+ * Panel para productos sin foto válida (S1B). No es una imagen: no compite con las fotos
+ * reales, no se indexa como imagen del producto y no sugiere un producto distinto.
+ */
+interface Props {
+  reference?: string | null;
+  size?: 'card' | 'hero';
+}
+const { reference, size = 'card' } = Astro.props;
+---
+
+<div
+  class:list={[
+    'w-full h-full flex flex-col items-center justify-center text-center gap-2 bg-ks-navy-wash text-ks-navy/70 px-4',
+    size === 'hero' ? 'min-h-[320px]' : '',
+  ]}
+  data-photo-pending
+>
+  <Icon name="package" size={size === 'hero' ? 48 : 32} class="opacity-60" />
+  <p class:list={['font-semibold', size === 'hero' ? 'text-base' : 'text-sm']}>Foto en actualización</p>
+  {reference && <p class="text-xs opacity-80">Ref. {reference} · pídela por WhatsApp</p>}
+</div>

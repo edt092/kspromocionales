@@ -1,5 +1,5 @@
 ---
-import { getProductImage, getValidProductImages } from '@/lib/product-image';
+import { getProductPhoto, hasProductPhoto } from '@/lib/product-image';
 import Icon from '@/components/Icon.astro';
 import { SITE } from '@/lib/site';
 import { generalWhatsappUrl } from '@/lib/whatsapp';
@@ -14,8 +14,8 @@ const allProducts = products as { images?: string[]; categoryId?: string; name: 
 const seenCategories = new Set<string>();
 const curated: typeof allProducts = [];
 
-// Solo productos con una imagen servible real (no placeholder): ver src/lib/product-image.ts.
-const hasImage = (p: { images?: string[] }) => getValidProductImages(p.images).length > 0;
+// Solo productos con foto válida (LOCAL_VALID/EXTERNAL_VALID, ver src/lib/image-health.mjs).
+const hasImage = (p: { images?: string[] }) => hasProductPhoto(p);
 for (const p of allProducts) {
   if (!hasImage(p) || curated.length >= 28) continue;
   if (p.categoryId && seenCategories.has(p.categoryId)) continue;
@@ -92,7 +92,7 @@ curated.forEach((p, i) => showcaseColumns[i % SHOWCASE_COLS].push(p));
               {[...col, ...col].map((p, tileIndex) => (
                 <div class="marquee-tile relative aspect-square rounded-xl overflow-hidden border border-white/10 bg-white/5 shrink-0">
                   <img
-                    src={getProductImage(p.images)}
+                    src={getProductPhoto(p.images)!}
                     alt=""
                     loading={tileIndex < 3 ? 'eager' : 'lazy'}
                     fetchpriority={i === 0 && tileIndex === 0 ? 'high' : undefined}

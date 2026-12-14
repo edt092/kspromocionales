@@ -1,6 +1,7 @@
 import products from '@data/products.json';
 import categories from '@data/categories.json';
 import { evaluateProductIndexability } from '@/lib/product-indexability';
+import { hasProductPhoto } from '@/lib/product-image';
 
 /**
  * Acceso único al catálogo (T03/T10). Un producto tiene una categoría primaria (`categoryId`,
@@ -63,6 +64,15 @@ export function productsInCategory(category: Category | string): Product[] {
   return (id && productsByCategoryId.get(id)) || [];
 }
 
+/**
+ * Orden de listado de una categoría (S1B): primero las fichas con foto válida, después el resto,
+ * conservando el orden original dentro de cada grupo. Ningún producto sale del listado.
+ */
+export function productsInCategoryForListing(category: Category | string): Product[] {
+  const list = productsInCategory(category);
+  return [...list.filter((p) => hasProductPhoto(p)), ...list.filter((p) => !hasProductPhoto(p))];
+}
+
 export function categoryProductCount(category: Category | string): number {
   return productsInCategory(category).length;
 }
@@ -82,7 +92,8 @@ export function categoriesByIds(ids: readonly string[]): Category[] {
  */
 export function curatedProducts(categoryIds: readonly string[], count: number): Product[] {
   const queues = categoryIds.map((id) =>
-    productsInCategory(id).filter((p) => evaluateProductIndexability(p as any).status === 'indexable')
+    // Home, hubs y destacados: solo fichas con foto válida (S1B); las demás siguen en su categoría.
+    productsInCategory(id).filter((p) => evaluateProductIndexability(p as any).status === 'indexable' && hasProductPhoto(p))
   );
   const out: Product[] = [];
   const seen = new Set<string>();
@@ -148,6 +159,7 @@ export function relatedProducts(p: Product, limit = 4): Product[] {
       seen.add(c.slug);
       if (p.sourceProductId && c.sourceProductId === p.sourceProductId) continue;
       if (!isIndexable(c)) continue;
+      if (!hasProductPhoto(c)) continue; // relacionados: solo con foto válida (S1B)
       const cCats = productCategoryIds(c);
       const cTokens = nameTokens(c.name);
       let score = 0;

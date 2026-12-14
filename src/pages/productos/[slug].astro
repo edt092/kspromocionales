@@ -4,7 +4,8 @@ import ProductCard from '@/components/ProductCard.astro';
 import Icon from '@/components/Icon.astro';
 import { productWhatsappUrl } from '@/lib/whatsapp';
 import { SITE } from '@/lib/site';
-import { getProductImage } from '@/lib/product-image';
+import { getProductPhoto } from '@/lib/product-image';
+import PhotoPending from '@/components/PhotoPending.astro';
 import { breadcrumbListSchema, type BreadcrumbItem } from '@/lib/schema';
 import { evaluateProductIndexability } from '@/lib/product-indexability';
 import { allProducts, primaryCategoryOf, relatedProducts } from '@/lib/catalog';
@@ -19,7 +20,9 @@ export function getStaticPaths() {
 const { product } = Astro.props;
 const category = primaryCategoryOf(product);
 const related = relatedProducts(product, 4);
-const image = getProductImage(product.images);
+// Sin foto válida la ficha sigue en 200, indexable según su contenido y en el sitemap (la imagen
+// no decide la indexabilidad); solo se cambia el bloque visual y og:image usa el valor por defecto.
+const image = getProductPhoto(product.images);
 const ctaUrl = productWhatsappUrl(product);
 const productUrl = `${SITE.url}/productos/${product.slug}/`;
 const indexability = evaluateProductIndexability(product as any);
@@ -50,7 +53,7 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
 <BaseLayout
   title={product.seoTitle || `${product.name} Personalizado | Colombia`}
   description={product.seoDescription || product.shortDescription || product.description}
-  ogImage={image}
+  ogImage={image ?? undefined}
   robots={indexability.indexable ? undefined : 'noindex, follow'}
   jsonLd={jsonLd}
   pageType="ficha"
@@ -77,7 +80,11 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
   <section class="py-6 lg:py-16">
     <div class="container-ks grid lg:grid-cols-2 gap-6 lg:gap-12">
       <div class="aspect-product rounded-2xl overflow-hidden bg-ks-navy-wash w-full max-w-[18rem] sm:max-w-sm mx-auto lg:max-w-none">
-        <img src={image} alt={product.name} fetchpriority="high" decoding="async" class="w-full h-full object-cover" width="600" height="600" />
+        {image ? (
+          <img src={image} alt={product.name} fetchpriority="high" decoding="async" class="w-full h-full object-cover" width="600" height="600" />
+        ) : (
+          <PhotoPending reference={product.sourceProductId} size="hero" />
+        )}
       </div>
 
       <div>
@@ -112,7 +119,7 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
             data-slug={product.slug}
             data-name={product.name}
             data-ref={product.sourceProductId ?? ''}
-            data-image={image}
+            data-image={image ?? ''}
           >
             <Icon name="plus" size={18} /> Añadir a mi cotización
           </button>
