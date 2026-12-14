@@ -13,6 +13,8 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { sanitizeBlogHtml } from '../src/lib/blog-sanitize.mjs';
+import { foreignWhatsappNumbers, normalizeWhatsappLinks } from '../src/lib/contact-policy.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -147,9 +149,12 @@ async function seedBlog() {
     }
     if (next.tags) next.tags = next.tags.map(adaptText);
     adaptedPosts.push(next);
-    contentEntries[next.slug] = adaptText(blogContent[post.slug]);
+    // El HTML de Ecuador trae el WhatsApp de Ecuador, promesas y testimonios de ejemplo:
+    // se sanea con las mismas reglas que usa el render (src/lib/blog-sanitize.mjs).
+    contentEntries[next.slug] = sanitizeBlogHtml(adaptText(blogContent[post.slug]));
   }
 
+  assertNoForeignWhatsapp('blog', { adaptedPosts, contentEntries });
   await mkdir(path.join(ROOT, 'data/blog/content'), { recursive: true });
   await writeFile(path.join(ROOT, 'data/blog/posts.json'), JSON.stringify(adaptedPosts, null, 2), 'utf-8');
 
@@ -159,12 +164,28 @@ async function seedBlog() {
   return adaptedPosts.length;
 }
 
+// Guardas (sesión 1, S1A): este script reescribe products.json, categories.json y el blog
+// completos desde el repositorio de Ecuador. Ejecutarlo hoy borraría todas las correcciones
+// hechas en Colombia, así que exige una confirmación explícita, y nunca escribe datos con
+// enlaces de WhatsApp que no sean el colombiano.
+function assertNoForeignWhatsapp(label, value) {
+  const foreign = foreignWhatsappNumbers(JSON.stringify(value));
+  if (foreign.length) throw new Error(`${label}: WhatsApp extranjero ${foreign.join(', ')}; no se escribe nada.`);
+}
+
 async function main() {
+  if (!process.argv.includes('--overwrite-colombia-data')) {
+    console.error('seed-from-ecuador.mjs SOBRESCRIBE el catálogo y el blog de Colombia con datos de Ecuador.');
+    console.error('Solo para reconstruir desde cero. Si es lo que quieres: node scripts/seed-from-ecuador.mjs --overwrite-colombia-data');
+    process.exit(2);
+  }
   const productsRaw = await readFile(path.join(SOURCE_REPO, 'data/products.json'), 'utf-8');
   const categoriesRaw = await readFile(path.join(SOURCE_REPO, 'data/categories.json'), 'utf-8');
 
-  const products = JSON.parse(productsRaw).map(adaptProduct);
-  const categories = JSON.parse(categoriesRaw).map(adaptCategory);
+  const products = JSON.parse(normalizeWhatsappLinks(productsRaw)).map(adaptProduct);
+  const categories = JSON.parse(normalizeWhatsappLinks(categoriesRaw)).map(adaptCategory);
+  assertNoForeignWhatsapp('products.json', products);
+  assertNoForeignWhatsapp('categories.json', categories);
 
   // Adaptar el slug puede, en casos raros, hacer colisionar dos productos
   // (ej. uno ya terminaba en "-colombia" y otro en "-ecuador" -> mismo

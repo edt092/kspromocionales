@@ -1,6 +1,7 @@
 import posts from '@data/blog/posts.json';
 import { blogContent } from '@data/blog/content/index.js';
 import { resolveSupplierImageUrl } from '@/lib/product-image';
+import { sanitizeBlogHtml } from '@/lib/blog-sanitize.mjs';
 
 export interface BlogPost {
   id: string;
@@ -34,6 +35,8 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 }
 
 export function getPostContent(slug: string): string {
-  const html = (blogContent as Record<string, string>)[slug] ?? '';
+  // Última barrera: aunque una importación futura traiga el WhatsApp de Ecuador o promesas sin
+  // respaldo, el HTML publicado pasa por las reglas centralizadas (src/lib/blog-sanitize.mjs).
+  const html = sanitizeBlogHtml((blogContent as Record<string, string>)[slug] ?? '');
   return html.replace(/https?:\/\/(?:www\.)?catalogospromocionales\.com\/images\//gi, (m) => resolveSupplierImageUrl(m));
 }

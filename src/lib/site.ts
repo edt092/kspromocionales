@@ -1,3 +1,5 @@
+import { WHATSAPP_NUMBER_CO } from './contact-policy.mjs';
+
 export const SITE = {
   name: 'KS Promocionales',
   legalName: 'KS Promocionales Colombia',
@@ -6,7 +8,8 @@ export const SITE = {
   country: 'Colombia',
   locale: 'es_CO',
   hreflang: 'es-CO',
-  whatsappNumber: '573106629590',
+  /** Único número comercial; definido en contact-policy.mjs para que scripts y pruebas lo compartan. */
+  whatsappNumber: WHATSAPP_NUMBER_CO,
   whatsappDisplay: '+57 310 662 9590',
   primaryCity: 'Bucaramanga',
   /** Base operativa real (no punto de atención al público). Ver SEO_AUDIT_1.md, Fase 6. */
