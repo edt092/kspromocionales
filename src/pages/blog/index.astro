@@ -1,4 +1,5 @@
 ---
+import PhotoPending from '@/components/PhotoPending.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
 import { getAllPosts } from '@/lib/blog';
@@ -48,7 +49,11 @@ const jsonLd = [
           style={`--stagger: ${(i % 6) * 60}ms`}
         >
           <div class="aspect-category overflow-hidden bg-ks-navy-wash">
-            <img src={post.image} alt={post.title} loading={i < 3 ? 'eager' : 'lazy'} class="w-full h-full object-cover" width="400" height="300" />
+            {post.image ? (
+              <img src={post.image} alt={post.title} loading={i < 3 ? 'eager' : 'lazy'} class="w-full h-full object-cover" width="400" height="300" />
+            ) : (
+              <PhotoPending />
+            )}
           </div>
           <div class="p-5">
             <p class="text-[11px] uppercase tracking-wide text-ks-orange font-semibold mb-2">{post.categoryName}</p>
