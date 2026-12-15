@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/seo-audit.mjs --strict && astro check && astro build",
+    "build": "node scripts/seo-audit.mjs --strict && astro check && astro build && node scripts/audit-dist-commercial.mjs",
+    "audit:commercial": "node scripts/audit-dist-commercial.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "seed:colombia": "node scripts/seed-from-ecuador.mjs",
