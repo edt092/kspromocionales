@@ -6,8 +6,10 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/seo-audit.mjs --strict && astro check && astro build && node scripts/audit-dist-commercial.mjs",
+    "build": "node scripts/seo-audit.mjs --strict && astro check && astro build && node scripts/audit-dist-commercial.mjs && node --test \"scripts/catalog-integrity/tests/*.test.mjs\"",
     "audit:commercial": "node scripts/audit-dist-commercial.mjs",
+    "images:health": "node scripts/catalog-integrity/image-health.mjs",
+    "test:dist": "node --test \"scripts/catalog-integrity/tests/*.test.mjs\"",
     "preview": "astro preview",
     "astro": "astro",
     "seed:colombia": "node scripts/seed-from-ecuador.mjs",

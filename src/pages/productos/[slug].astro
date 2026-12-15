@@ -4,7 +4,9 @@ import ProductCard from '@/components/ProductCard.astro';
 import Icon from '@/components/Icon.astro';
 import { productWhatsappUrl } from '@/lib/whatsapp';
 import { SITE } from '@/lib/site';
-import { getProductImage } from '@/lib/product-image';
+import { getProductPhoto } from '@/lib/product-image';
+import PhotoPending from '@/components/PhotoPending.astro';
+import { providerRef, quoteRef } from '@/lib/product-ref.mjs';
 import { breadcrumbListSchema, type BreadcrumbItem } from '@/lib/schema';
 import { evaluateProductIndexability } from '@/lib/product-indexability';
 import { allProducts, primaryCategoryOf, relatedProducts } from '@/lib/catalog';
@@ -19,8 +21,12 @@ export function getStaticPaths() {
 const { product } = Astro.props;
 const category = primaryCategoryOf(product);
 const related = relatedProducts(product, 4);
-const image = getProductImage(product.images);
+// Sin foto válida la ficha sigue en 200, indexable según su contenido y en el sitemap (la imagen
+// no decide la indexabilidad); solo se cambia el bloque visual y og:image usa el valor por defecto.
+const image = getProductPhoto(product.images);
 const ctaUrl = productWhatsappUrl(product);
+// REF comercial del proveedor (TE-647) si existe; si no, el id del proveedor (como antes).
+const displayRef = quoteRef(product);
 const productUrl = `${SITE.url}/productos/${product.slug}/`;
 const indexability = evaluateProductIndexability(product as any);
 
@@ -50,7 +56,7 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
 <BaseLayout
   title={product.seoTitle || `${product.name} Personalizado | Colombia`}
   description={product.seoDescription || product.shortDescription || product.description}
-  ogImage={image}
+  ogImage={image ?? undefined}
   robots={indexability.indexable ? undefined : 'noindex, follow'}
   jsonLd={jsonLd}
   pageType="ficha"
@@ -77,7 +83,11 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
   <section class="py-6 lg:py-16">
     <div class="container-ks grid lg:grid-cols-2 gap-6 lg:gap-12">
       <div class="aspect-product rounded-2xl overflow-hidden bg-ks-navy-wash w-full max-w-[18rem] sm:max-w-sm mx-auto lg:max-w-none">
-        <img src={image} alt={product.name} fetchpriority="high" decoding="async" class="w-full h-full object-cover" width="600" height="600" />
+        {image ? (
+          <img src={image} alt={product.name} fetchpriority="high" decoding="async" class="w-full h-full object-cover" width="600" height="600" />
+        ) : (
+          <PhotoPending reference={providerRef(product)} size="hero" />
+        )}
       </div>
 
       <div>
@@ -87,8 +97,8 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
           </a>
         )}
         <h1 class="text-2xl sm:text-4xl font-heading font-bold text-[#0A0A23] mb-1 leading-tight">{product.name}</h1>
-        {product.sourceProductId && (
-          <p class="text-sm text-gray-500 mb-3 sm:mb-4">Referencia: <span class="font-medium text-gray-700">{product.sourceProductId}</span></p>
+        {displayRef && (
+          <p class="text-sm text-gray-500 mb-3 sm:mb-4">Referencia: <span class="font-medium text-gray-700">{displayRef}</span></p>
         )}
         {product.shortDescription && <p class="text-base sm:text-lg text-gray-600 mb-5 sm:mb-8 leading-relaxed">{product.shortDescription}</p>}
 
@@ -111,8 +121,8 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
             data-add-to-quote
             data-slug={product.slug}
             data-name={product.name}
-            data-ref={product.sourceProductId ?? ''}
-            data-image={image}
+            data-ref={displayRef ?? ''}
+            data-image={image ?? ''}
           >
             <Icon name="plus" size={18} /> Añadir a mi cotización
           </button>

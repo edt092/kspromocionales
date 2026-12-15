@@ -98,12 +98,14 @@ const waUrl = generalWhatsappUrl();
   function card(p: any): string {
     return `<article class="card-product">
       <a href="/productos/${encodeURIComponent(p.slug)}/" class="block aspect-product overflow-hidden bg-ks-navy-wash">
-        <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" width="400" height="400" class="w-full h-full object-cover" />
+        ${p.image
+          ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" width="400" height="400" class="w-full h-full object-cover" />`
+          : `<div class="w-full h-full flex flex-col items-center justify-center text-center gap-1 text-ks-navy px-4" data-photo-pending><p class="text-sm font-semibold">Imagen no disponible</p>${p.providerRef ? `<p class="text-xs">Ref. ${esc(p.providerRef)}</p>` : ''}<p class="text-xs">Consulta detalles por WhatsApp</p></div>`}
       </a>
       <div class="p-4">
         ${p.category ? `<p class="text-xs uppercase tracking-wide text-label-light font-semibold mb-1">${esc(p.category.name)}</p>` : ''}
         <a href="/productos/${encodeURIComponent(p.slug)}/" class="font-heading font-bold text-[#0A0A23] leading-snug hover:text-ks-navy">${esc(p.name)}</a>
-        ${p.ref ? `<p class="text-xs text-gray-500 mt-1">Referencia ${esc(p.ref)}</p>` : ''}
+        ${p.providerRef || p.ref ? `<p class="text-xs text-gray-500 mt-1">Referencia ${esc(p.providerRef || p.ref)}</p>` : ''}
       </div>
     </article>`;
   }
