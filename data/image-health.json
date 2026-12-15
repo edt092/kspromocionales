@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T15:05:07.434Z",
+ "generatedAt": "2026-12-15T00:14:47.594Z",
  "policy": "src/lib/image-health.mjs",
  "counts": {
   "LOCAL_VALID": 1637,
@@ -31464,6 +31464,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos-s/13502.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31498,6 +31505,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10011.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31532,6 +31546,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10019.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31566,6 +31587,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10021.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31600,6 +31628,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10031.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31634,6 +31669,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10034.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31668,6 +31710,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10051.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31702,6 +31751,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10055.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31736,6 +31792,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10065.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31770,6 +31833,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10074.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31804,6 +31874,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10083.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31838,6 +31915,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10098.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31872,6 +31956,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10105.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31906,6 +31997,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10108.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31940,6 +32038,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10109.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -31974,6 +32079,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10113.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32008,6 +32120,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10125.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32042,6 +32161,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10135.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32076,6 +32202,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10146.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32110,6 +32243,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10147.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32144,6 +32284,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10177.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32178,6 +32325,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10197.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32212,6 +32366,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10282.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32246,6 +32407,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10300.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32280,6 +32448,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10322.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32314,6 +32489,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10353.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32348,6 +32530,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10360.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32382,6 +32571,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10434.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32416,6 +32612,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10460.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32450,6 +32653,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10467.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32484,6 +32694,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10472.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32518,6 +32735,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10476.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32552,6 +32776,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10482.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32586,6 +32817,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10491.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32620,6 +32858,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10496.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32654,6 +32899,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10497.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32688,6 +32940,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10526.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32722,6 +32981,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10528.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32756,6 +33022,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10532.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32790,6 +33063,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10533.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32824,6 +33104,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10546.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32858,6 +33145,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10591.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32892,6 +33186,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10612.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32926,6 +33227,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10653.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32960,6 +33268,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10677.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -32994,6 +33309,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10686.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33028,6 +33350,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10688.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33083,6 +33412,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10790.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33117,6 +33453,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10796.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33151,6 +33494,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10812.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33185,6 +33535,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10835.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33219,6 +33576,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/1085.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33253,6 +33617,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10897.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33287,6 +33658,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10898.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33321,6 +33699,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10923.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33355,6 +33740,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10960.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33389,6 +33781,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10965.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33423,6 +33822,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10966.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33457,6 +33863,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10980.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33491,6 +33904,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10990.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33525,6 +33945,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10992.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33559,6 +33986,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/10999.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33593,6 +34027,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11020.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33627,6 +34068,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11022.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33661,6 +34109,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11027.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33695,6 +34150,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11049.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33729,6 +34191,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11053.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33763,6 +34232,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11056.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33797,6 +34273,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11059.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33831,6 +34314,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11113.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33865,6 +34355,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11114.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33899,6 +34396,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11149.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33933,6 +34437,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11150.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -33967,6 +34478,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/11151.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34001,6 +34519,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13168.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34035,6 +34560,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13173.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34069,6 +34601,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13195.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34103,6 +34642,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13197.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34137,6 +34683,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13202.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34171,6 +34724,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13203.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34205,6 +34765,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13204.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34239,6 +34806,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13210.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34273,6 +34847,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13211.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34307,6 +34888,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13212.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34341,6 +34929,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13219.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34375,6 +34970,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13236.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34409,6 +35011,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13258.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34443,6 +35052,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13262.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34477,6 +35093,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13267.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34511,6 +35134,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13273.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34545,6 +35175,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13276.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34579,6 +35216,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13278.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34613,6 +35257,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13283.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34647,6 +35298,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13284.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34681,6 +35339,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13285.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34715,6 +35380,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13288.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34749,6 +35421,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13291.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34783,6 +35462,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13297.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34817,6 +35503,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13313.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34851,6 +35544,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13316.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34885,6 +35585,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13328.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34919,6 +35626,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13336.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34953,6 +35667,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13341.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -34987,6 +35708,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13347.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35021,6 +35749,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13348.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35055,6 +35790,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13368.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35089,6 +35831,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13369.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35123,6 +35872,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13370.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35157,6 +35913,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13372.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35191,6 +35954,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13374.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35225,6 +35995,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13385.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35259,6 +36036,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13388.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35293,6 +36077,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13389.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35327,6 +36118,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13390.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35361,6 +36159,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13397.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35395,6 +36200,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13398.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35429,6 +36241,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13405.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35463,6 +36282,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13411.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35497,6 +36323,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13415.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35531,6 +36364,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/1342.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35565,6 +36405,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13421.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35599,6 +36446,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13422.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35633,6 +36487,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13427.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35667,6 +36528,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13440.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35701,6 +36569,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13468.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35735,6 +36610,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13470.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35769,6 +36651,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13476.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35803,6 +36692,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13524.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35837,6 +36733,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13528.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35871,6 +36774,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13529.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35905,6 +36815,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13541.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35939,6 +36856,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13560.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -35973,6 +36897,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13571.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36007,6 +36938,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13575.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36041,6 +36979,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13596.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36075,6 +37020,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/13616.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36109,6 +37061,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/1442.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36166,6 +37125,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2006.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36200,6 +37166,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2007.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36234,6 +37207,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2008.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36288,6 +37268,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2257.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36322,6 +37309,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2362.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36356,6 +37350,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2374.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36390,6 +37391,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2375.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36424,6 +37432,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2381.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36458,6 +37473,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2385.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36492,6 +37514,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2388.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36526,6 +37555,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2389.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36560,6 +37596,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2390.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36594,6 +37637,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2542.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36628,6 +37678,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2547.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36662,6 +37719,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2789.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36696,6 +37760,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2831.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36730,6 +37801,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2864.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36764,6 +37842,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2865.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36798,6 +37883,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2866.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36832,6 +37924,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2868.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36866,6 +37965,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2870.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36900,6 +38006,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2873.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36934,6 +38047,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/2874.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -36968,6 +38088,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3010.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37002,6 +38129,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3244.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37036,6 +38170,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3256.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37070,6 +38211,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3267.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37104,6 +38252,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3270.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37138,6 +38293,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3274.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37172,6 +38334,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3277.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37206,6 +38375,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3280.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37240,6 +38416,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3348.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37274,6 +38457,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3359.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37308,6 +38498,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3471.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37342,6 +38539,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3472.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37396,6 +38600,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3549.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37430,6 +38641,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3742.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37464,6 +38682,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/3869.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37498,6 +38723,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4056.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37532,6 +38764,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4067.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37566,6 +38805,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4078.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37600,6 +38846,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4080.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37634,6 +38887,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4086.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37668,6 +38928,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4094.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37702,6 +38969,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4213.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37736,6 +39010,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4417.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37770,6 +39051,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4432.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37804,6 +39092,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4433.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37838,6 +39133,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4439.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37873,6 +39175,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4440.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37907,6 +39216,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4462.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37941,6 +39257,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4727.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -37975,6 +39298,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4790.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38009,6 +39339,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4808.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38043,6 +39380,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/4813.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38077,6 +39421,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5159.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38112,6 +39463,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5184.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38146,6 +39504,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5245.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38180,6 +39545,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5252.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38214,6 +39586,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5277.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38248,6 +39627,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5291.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38282,6 +39668,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5389.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38316,6 +39709,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5399.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38350,6 +39750,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5412.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38384,6 +39791,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5437.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38418,6 +39832,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5481.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38452,6 +39873,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5482.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38486,6 +39914,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5486.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38520,6 +39955,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5497.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38554,6 +39996,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5499.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38588,6 +40037,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5542.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38622,6 +40078,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5547.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38656,6 +40119,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5657.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38690,6 +40160,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5683.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38724,6 +40201,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5741.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38758,6 +40242,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5744.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38792,6 +40283,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5756.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38826,6 +40324,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5820.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38860,6 +40365,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5857.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38914,6 +40426,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5883.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38948,6 +40467,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/5891.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -38982,6 +40508,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6034.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39016,6 +40549,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6045.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39050,6 +40590,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6047.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39084,6 +40631,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6048.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39118,6 +40672,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6051.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39173,6 +40734,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6131.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39207,6 +40775,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6161.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39241,6 +40816,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6269.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39275,6 +40857,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6322.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39309,6 +40898,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6460.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39343,6 +40939,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6463.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39377,6 +40980,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6560.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39411,6 +41021,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6572.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39445,6 +41062,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6705.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39479,6 +41103,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6706.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39513,6 +41144,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6753.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39547,6 +41185,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6809.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39581,6 +41226,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6848.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39615,6 +41267,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6919.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39649,6 +41308,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6944.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39683,6 +41349,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/6992.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39717,6 +41390,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7010.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39751,6 +41431,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7016.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39785,6 +41472,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7056.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39819,6 +41513,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7208.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39853,6 +41554,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7326.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39887,6 +41595,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7330.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39921,6 +41636,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7338.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39955,6 +41677,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7348.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -39989,6 +41718,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7349.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40023,6 +41759,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7352.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40057,6 +41800,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7369.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40091,6 +41841,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7379.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40125,6 +41882,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7406.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40159,6 +41923,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7423.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40193,6 +41964,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7453.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40227,6 +42005,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7491.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40261,6 +42046,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7611.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40295,6 +42087,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7613.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40329,6 +42128,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7628.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40363,6 +42169,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7734.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40397,6 +42210,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7764.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40431,6 +42251,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7793.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40465,6 +42292,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7809.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40499,6 +42333,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7929.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40533,6 +42374,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7938.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40567,6 +42415,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7944.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40601,6 +42456,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/7987.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40635,6 +42497,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8037.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40669,6 +42538,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8060.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40703,6 +42579,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8117.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40737,6 +42620,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8270.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40771,6 +42661,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8463.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40805,6 +42702,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8474.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40839,6 +42743,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8475.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40873,6 +42784,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8507.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40907,6 +42825,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8575.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40941,6 +42866,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8577.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -40975,6 +42907,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8578.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41009,6 +42948,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8584.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41043,6 +42989,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8592.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41077,6 +43030,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8594.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41111,6 +43071,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8606.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41145,6 +43112,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8610.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41179,6 +43153,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8659.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41213,6 +43194,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8665.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41247,6 +43235,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8712.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41281,6 +43276,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8715.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41315,6 +43317,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8720.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41349,6 +43358,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8721.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41383,6 +43399,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8722.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41417,6 +43440,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8730.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41451,6 +43481,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8731.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41485,6 +43522,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8735.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41519,6 +43563,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8884.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41553,6 +43604,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8919.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41587,6 +43645,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8927.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41621,6 +43686,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8953.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41655,6 +43727,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/8986.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41689,6 +43768,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9050.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41723,6 +43809,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/912.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41757,6 +43850,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9132.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41791,6 +43891,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9137.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41825,6 +43932,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9139.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41859,6 +43973,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9144.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41893,6 +44014,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9154.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41927,6 +44055,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9191.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41961,6 +44096,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9194.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -41995,6 +44137,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9217.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42029,6 +44178,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9241.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42063,6 +44219,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9252.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42097,6 +44260,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9258.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42131,6 +44301,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9268.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42165,6 +44342,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/933.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42199,6 +44383,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9403.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42233,6 +44424,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9439.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42267,6 +44465,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9449.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42301,6 +44506,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9468.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42335,6 +44547,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9475.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42369,6 +44588,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9482.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42403,6 +44629,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9483.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42437,6 +44670,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9490.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42471,6 +44711,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9492.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42505,6 +44752,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9494.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42539,6 +44793,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9529.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42594,6 +44855,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9572.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42628,6 +44896,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9588.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42662,6 +44937,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9603.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42696,6 +44978,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9618.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42730,6 +45019,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9619.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42764,6 +45060,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9636.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42798,6 +45101,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9681.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42832,6 +45142,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9721.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42866,6 +45183,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9724.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42900,6 +45224,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9729.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42934,6 +45265,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9731.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -42968,6 +45306,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9736.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43002,6 +45347,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9737.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43036,6 +45388,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9757.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43070,6 +45429,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9758.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43104,6 +45470,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9773.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43138,6 +45511,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9786.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43172,6 +45552,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9796.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43206,6 +45593,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9798.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43240,6 +45634,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9801.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43274,6 +45675,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9804.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43308,6 +45716,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9812.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43342,6 +45757,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9836.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43376,6 +45798,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9840.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43410,6 +45839,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9855.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43444,6 +45880,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9865.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43478,6 +45921,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9923.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43512,6 +45962,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9929.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43546,6 +46003,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9930.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43580,6 +46044,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9946.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43614,6 +46085,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9954.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43648,6 +46126,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9959.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43682,6 +46167,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9968.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43716,6 +46208,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/productos/9979.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43855,6 +46354,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/PORATADA-CATALOGO-MUNDIAL-WEB.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43889,6 +46395,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/PORTADA-CATEGORIAS-NOVELTIES-2026-WEB.JPG"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43923,6 +46436,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/PORTADA-NOVELTIES-2026-WEB.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
@@ -43957,6 +46477,13 @@
      "contentType": "text/html; charset=UTF-8",
      "bytes": 993,
      "finalUrl": "https://catalogospromocionales.com/images/PRODUCCION_NACIONAL.jpg"
+    },
+    {
+     "at": "2026-12-15T00:12:13Z",
+     "ok": false,
+     "http": 404,
+     "error": "host_reescrito_sin_dns",
+     "source": "probe-t3.json"
     }
    ],
    "usedBy": [
