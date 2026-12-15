@@ -3,6 +3,7 @@ import Icon from '@/components/Icon.astro';
 import { productWhatsappUrl } from '@/lib/whatsapp';
 import { getProductPhoto } from '@/lib/product-image';
 import PhotoPending from '@/components/PhotoPending.astro';
+import { providerRef } from '@/lib/product-ref.mjs';
 
 interface Props {
   product: {
@@ -13,6 +14,7 @@ interface Props {
     categoria?: string;
     whatsappMessage?: string;
     sourceProductId?: string;
+    referencia_proveedor?: string;
     featured?: boolean;
     bestseller?: boolean;
   };
@@ -37,7 +39,7 @@ const image = getProductPhoto(product.images);
         height="400"
       />
     ) : (
-      <PhotoPending reference={product.sourceProductId} />
+      <PhotoPending reference={providerRef(product)} />
     )}
     {product.bestseller && <span class="badge-popular absolute top-3 left-3">Bestseller</span>}
   </a>
