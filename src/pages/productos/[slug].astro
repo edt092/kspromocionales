@@ -6,6 +6,7 @@ import { productWhatsappUrl } from '@/lib/whatsapp';
 import { SITE } from '@/lib/site';
 import { getProductPhoto } from '@/lib/product-image';
 import PhotoPending from '@/components/PhotoPending.astro';
+import { providerRef, quoteRef } from '@/lib/product-ref.mjs';
 import { breadcrumbListSchema, type BreadcrumbItem } from '@/lib/schema';
 import { evaluateProductIndexability } from '@/lib/product-indexability';
 import { allProducts, primaryCategoryOf, relatedProducts } from '@/lib/catalog';
@@ -24,6 +25,8 @@ const related = relatedProducts(product, 4);
 // no decide la indexabilidad); solo se cambia el bloque visual y og:image usa el valor por defecto.
 const image = getProductPhoto(product.images);
 const ctaUrl = productWhatsappUrl(product);
+// REF comercial del proveedor (TE-647) si existe; si no, el id del proveedor (como antes).
+const displayRef = quoteRef(product);
 const productUrl = `${SITE.url}/productos/${product.slug}/`;
 const indexability = evaluateProductIndexability(product as any);
 
@@ -83,7 +86,7 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
         {image ? (
           <img src={image} alt={product.name} fetchpriority="high" decoding="async" class="w-full h-full object-cover" width="600" height="600" />
         ) : (
-          <PhotoPending reference={product.sourceProductId} size="hero" />
+          <PhotoPending reference={providerRef(product)} size="hero" />
         )}
       </div>
 
@@ -94,8 +97,8 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
           </a>
         )}
         <h1 class="text-2xl sm:text-4xl font-heading font-bold text-[#0A0A23] mb-1 leading-tight">{product.name}</h1>
-        {product.sourceProductId && (
-          <p class="text-sm text-gray-500 mb-3 sm:mb-4">Referencia: <span class="font-medium text-gray-700">{product.sourceProductId}</span></p>
+        {displayRef && (
+          <p class="text-sm text-gray-500 mb-3 sm:mb-4">Referencia: <span class="font-medium text-gray-700">{displayRef}</span></p>
         )}
         {product.shortDescription && <p class="text-base sm:text-lg text-gray-600 mb-5 sm:mb-8 leading-relaxed">{product.shortDescription}</p>}
 
@@ -118,7 +121,7 @@ const facts = Object.entries((product.facts ?? {}) as Record<string, string>).fi
             data-add-to-quote
             data-slug={product.slug}
             data-name={product.name}
-            data-ref={product.sourceProductId ?? ''}
+            data-ref={displayRef ?? ''}
             data-image={image ?? ''}
           >
             <Icon name="plus" size={18} /> Añadir a mi cotización

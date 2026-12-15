@@ -1,4 +1,5 @@
 import { SITE } from './site';
+import { quoteRef } from './product-ref.mjs';
 
 /**
  * Enlaces a WhatsApp con mensaje preparado (auditoría UX/UI, UX-04).
@@ -60,8 +61,9 @@ export function quoteMessage(lines: QuoteLine[], ctx: QuoteContext = {}): { text
   return { text, fits: text.length <= WHATSAPP_MAX_CHARS };
 }
 
-export function productWhatsappUrl(product: { name: string; slug: string; sourceProductId?: string | null }): string {
-  return buildWhatsappUrl(quoteMessage([{ name: product.name, slug: product.slug, ref: product.sourceProductId ?? null }]).text);
+/** Mensaje de una ficha: nombre, REF del proveedor (o su id si no hay REF) y URL de la ficha. */
+export function productWhatsappUrl(product: { name: string; slug: string; sourceProductId?: string | null; referencia_proveedor?: string | null }): string {
+  return buildWhatsappUrl(quoteMessage([{ name: product.name, slug: product.slug, ref: quoteRef(product) }]).text);
 }
 
 export function cityWhatsappUrl(cityName: string): string {

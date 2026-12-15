@@ -1,24 +1,33 @@
 ---
 import Icon from '@/components/Icon.astro';
+import { cleanRef } from '@/lib/product-ref.mjs';
 /**
- * Panel para productos sin foto válida (S1B). No es una imagen: no compite con las fotos
- * reales, no se indexa como imagen del producto y no sugiere un producto distinto.
+ * Panel para contenido sin foto válida (S1B). No es una imagen: no tiene alt ni role="img",
+ * no se usa como og:image ni en JSON-LD y no sugiere que la foto llegará pronto.
+ * En cuanto el producto tiene una foto válida, la plantilla pinta la foto en su lugar.
+ *
+ * - `kind="product"` (por defecto): «Imagen no disponible», «Ref. X» solo si hay REF del
+ *   proveedor, y «Consulta detalles por WhatsApp».
+ * - `kind="generic"` (portadas de blog, categorías): solo «Imagen no disponible».
  */
 interface Props {
   reference?: string | null;
   size?: 'card' | 'hero';
+  kind?: 'product' | 'generic';
 }
-const { reference, size = 'card' } = Astro.props;
+const { reference, size = 'card', kind = 'product' } = Astro.props;
+const ref = kind === 'product' ? cleanRef(reference) : null;
 ---
 
 <div
   class:list={[
-    'w-full h-full flex flex-col items-center justify-center text-center gap-2 bg-ks-navy-wash text-ks-navy/70 px-4',
+    'w-full h-full flex flex-col items-center justify-center text-center gap-1.5 bg-ks-navy-wash text-ks-navy px-4',
     size === 'hero' ? 'min-h-[320px]' : '',
   ]}
   data-photo-pending
 >
   <Icon name="package" size={size === 'hero' ? 48 : 32} class="opacity-60" />
-  <p class:list={['font-semibold', size === 'hero' ? 'text-base' : 'text-sm']}>Foto en actualización</p>
-  {reference && <p class="text-xs opacity-80">Ref. {reference} · pídela por WhatsApp</p>}
+  <p class:list={['font-semibold', size === 'hero' ? 'text-base' : 'text-sm']}>Imagen no disponible</p>
+  {ref && <p class="text-xs">Ref. {ref}</p>}
+  {kind === 'product' && <p class="text-xs">Consulta detalles por WhatsApp</p>}
 </div>

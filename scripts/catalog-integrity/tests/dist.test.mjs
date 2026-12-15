@@ -161,3 +161,82 @@ test('flujo de cotización: cada ficha tiene el botón con datos coherentes y ex
   }
   assert.deepEqual(bad.slice(0, 10), [], `${bad.length} fichas`);
 });
+
+// ----------------------------------------------------------------- panel «Imagen no disponible» (S1 final)
+const panelsIn = (h) => [...h.matchAll(/<div[^>]*data-photo-pending[^>]*>[\s\S]*?<\/div>/g)].map((m) => m[0]);
+const textOf = (s) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const cleanRefOf = (v) => (v === null || v === undefined || /^(?:|null|undefined|nan|none|-)$/i.test(String(v).trim()) ? null : String(v).trim());
+const refOf = (p) => cleanRefOf(p.referencia_proveedor) ?? cleanRefOf(p.reference);
+
+test('panel sin imagen: ningún texto antiguo ni referencias vacías en el sitio publicado', () => {
+  const bad = [];
+  (function walk(dir) {
+    for (const name of readdirSync(dir)) {
+      const full = path.join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (/\.(?:html|js|json)$/.test(name)) {
+        const s = readFileSync(full, 'utf8');
+        if (/Foto en actualizaci|p[ií]dela por WhatsApp/i.test(s)) bad.push(`texto antiguo: ${path.relative(dist, full)}`);
+        if (/Ref\.\s*(?:undefined|null|NaN)\b|Referencia:?\s*(?:<[^>]+>\s*)*(?:undefined|null|NaN)\b/.test(s)) bad.push(`ref vacía: ${path.relative(dist, full)}`);
+      }
+    }
+  })(dist);
+  assert.deepEqual(bad.slice(0, 10), [], `${bad.length} archivos`);
+});
+
+test('panel sin imagen en la ficha: «Imagen no disponible», Ref. solo con REF real, WhatsApp, og:image por defecto', () => {
+  const bad = [];
+  let checked = 0;
+  for (const p of products) {
+    const h = html.get(`/productos/${p.slug}/`) ?? '';
+    // La foto principal es la única <img fetchpriority="high">; el panel principal es el de tamaño «hero».
+    const hasPhoto = /<img[^>]+fetchpriority="high"/.test(h);
+    const panel = panelsIn(h).find((d) => d.includes('min-h-[320px]'));
+    if (hasPhoto) continue;
+    checked++;
+    if (!panel) { bad.push(`${p.slug}: sin panel`); continue; }
+    const t = textOf(panel);
+    const ref = refOf(p);
+    const expected = ['Imagen no disponible', ...(ref ? [`Ref. ${ref}`] : []), 'Consulta detalles por WhatsApp'].join(' ');
+    if (t !== expected) bad.push(`${p.slug}: «${t}» ≠ «${expected}»`);
+    if (/<img|role="img"|\balt=/.test(panel)) bad.push(`${p.slug}: el panel se presenta como imagen`);
+    const og = h.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+    if (og !== 'https://www.kspromocionales.co/logo.png') bad.push(`${p.slug}: og:image ${og}`);
+    for (const ld of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      if (/"@type"\s*:\s*"Product"/.test(ld[1]) && /"image"/.test(ld[1])) bad.push(`${p.slug}: Product.image en JSON-LD`);
+    }
+  }
+  assert.ok(checked > 0, 'debe existir al menos una ficha sin foto para probar el panel');
+  assert.deepEqual(bad.slice(0, 10), [], `${bad.length} de ${checked} fichas sin foto`);
+});
+
+test('panel sin imagen en tarjetas: mismo texto; sin REF no muestra «Ref.»', () => {
+  const bad = [];
+  for (const [url, h] of html) for (const card of cardsIn(h)) {
+    const panel = panelsIn(card)[0];
+    if (!panel) continue;
+    const slug = card.match(/href="\/productos\/([^/"]+)\/"/)?.[1];
+    const p = products.find((x) => x.slug === slug);
+    if (!p) continue;
+    const ref = refOf(p);
+    const expected = ['Imagen no disponible', ...(ref ? [`Ref. ${ref}`] : []), 'Consulta detalles por WhatsApp'].join(' ');
+    if (textOf(panel) !== expected) bad.push(`${url} ${slug}: «${textOf(panel)}»`);
+  }
+  assert.deepEqual(bad.slice(0, 10), [], `${bad.length} tarjetas`);
+});
+
+test('WhatsApp de la ficha: mensaje con nombre, REF (o id) y URL de la ficha', () => {
+  const bad = [];
+  for (const p of products) {
+    const h = html.get(`/productos/${p.slug}/`) ?? '';
+    const href = h.match(/<a[^>]*href="(https:\/\/wa\.me\/[^"]+)"[^>]*data-primary-cta/)?.[1] ?? h.match(/<a[^>]*data-primary-cta[^>]*href="(https:\/\/wa\.me\/[^"]+)"/)?.[1] ?? h.match(/href="(https:\/\/wa\.me\/[^"]+)"\s+target="_blank"\s+rel="noopener noreferrer"\s+data-primary-cta/)?.[1];
+    if (!href) { bad.push(`${p.slug}: sin CTA`); continue; }
+    const text = decodeURIComponent(href.replace(/&amp;/g, '&').split('?text=')[1] ?? '');
+    const ref = refOf(p) ?? cleanRefOf(p.sourceProductId);
+    if (!href.startsWith('https://wa.me/573106629590?')) bad.push(`${p.slug}: número ${href.slice(0, 30)}`);
+    if (!text.includes(`https://www.kspromocionales.co/productos/${p.slug}/`)) bad.push(`${p.slug}: sin URL`);
+    if (ref && !text.includes(`Referencia: ${ref}`)) bad.push(`${p.slug}: sin REF ${ref}`);
+    if (/undefined|null/.test(text)) bad.push(`${p.slug}: texto con undefined/null`);
+  }
+  assert.deepEqual(bad.slice(0, 10), [], `${bad.length} fichas`);
+});
