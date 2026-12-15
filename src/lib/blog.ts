@@ -3,6 +3,7 @@ import { blogContent } from '@data/blog/content/index.js';
 import { getValidProductImages, getProductPhoto } from '@/lib/product-image';
 import { allProducts } from '@/lib/catalog';
 import { localizeImage, localizeBlogHtml } from '@/lib/blog-images.mjs';
+import { sanitizeBlogHtml } from '@/lib/blog-sanitize.mjs';
 
 export interface BlogPost {
   id: string;
@@ -46,5 +47,7 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 }
 
 export function getPostContent(slug: string): string {
-  return localizeBlogHtml((blogContent as Record<string, string>)[slug] ?? '', resolver);
+  // Última barrera: aunque una importación futura traiga el WhatsApp de Ecuador o promesas sin
+  // respaldo, el HTML publicado pasa por las reglas centralizadas (src/lib/blog-sanitize.mjs).
+  return localizeBlogHtml(sanitizeBlogHtml((blogContent as Record<string, string>)[slug] ?? ''), resolver);
 }
